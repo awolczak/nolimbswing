@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "nolimbswing",
+  "version": "${version}",
+  "name": "No Limb Swing",
+  "description": "Gracz nie macha rekami i nogami podczas ruchu - model zostaje jak przy staniu w miejscu.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["nolimbswing.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
